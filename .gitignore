@@ -1,0 +1,38 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+.venv*/
+venv/
+
+# Local dependency/runtime folders
+.deps/
+
+# Build artifacts
+build/
+dist/
+release/
+*.spec
+
+# Game assets and generated output
+SD/
+SD_output*/
+*_output*/
+*.mtn
+*.rl
+*.psb
+
+# Extracted/rendered media. Force-add intentional docs assets if needed.
+*.png
+*.webp
+*.gif
+*.mp4
+*.apng
+
+# Local/editor files
+.env
+.DS_Store
+Thumbs.db
